@@ -1,0 +1,6 @@
+CREATE TABLE usuarios_db (
+  id SERIAL PRIMARY KEY,
+  nombre VARCHAR(50) NOT NULL,
+  correo VARCHAR(100) UNIQUE NOT NULL,
+  contrasena VARCHAR(100) NOT NULL
+);
